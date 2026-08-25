@@ -1,0 +1,11 @@
+{
+  "id": "template:@kody-w/rapp-specs",
+  "name": "rapp-specs (the canon, callable)",
+  "kind": "specs-brain",
+  "visibility": "public",
+  "repo": "kody-w/rapp-specs",
+  "pull": "git clone https://github.com/kody-w/rapp-specs",
+  "mutate": "fork the sync pattern for your own spec family: edit CANON in tools/sync.py",
+  "description": "Every ecosystem protocol in one verifiable brain \u2014 rapp/1, dogg/0, rapp-brain/0, cast/0, skill-jacket/0 \u2014 daily-synced, tick-anchored, offline-callable by any AI.",
+  "incantation": "GHOST REVOKE DIVINATION JOT CUTLASS BASALT ANVIL"
+}
