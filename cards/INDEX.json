@@ -1,6 +1,6 @@
 {
   "schema": "rapterbox-templates/1",
-  "count": 8,
+  "count": 9,
   "cards": [
     "cards/dogg-markets.card.json",
     "cards/dogg-planet.card.json",
@@ -9,6 +9,7 @@
     "cards/dogg-mcp.card.json",
     "cards/doggcast.card.json",
     "cards/rapterbox-business-template.card.json",
-    "cards/rapterbox-ancestor.card.json"
+    "cards/rapterbox-ancestor.card.json",
+    "cards/rapp-brain.card.json"
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "id": "template:@kody-w/rapp-brain",
+  "name": "rapp-brain (knowledge as a dimension)",
+  "kind": "brain-protocol",
+  "visibility": "public",
+  "repo": "kody-w/rapp-brain",
+  "pull": "git clone https://github.com/kody-w/rapp-brain && python3 rapp-brain/brainify.py <your-md-dir> <slug> --dogg",
+  "mutate": "point brainify at any markdown folder; --dogg for a public network brain, default for on-device",
+  "description": "Turn any markdown folder into a verifiable, tick-anchored, assimilable brain \u2014 versioned by construction, forgeries bounced by arithmetic. This repo is itself the first public brain.",
+  "incantation": "STINT COLT HATCH QUENCH SERPENT DUNGEON CARVE"
+}
