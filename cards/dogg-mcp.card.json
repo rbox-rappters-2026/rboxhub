@@ -1,0 +1,11 @@
+{
+  "id": "template:@kody-w/dogg-mcp",
+  "name": "DOGG MCP server",
+  "kind": "agent-tooling",
+  "visibility": "public",
+  "repo": "kody-w/dogg-mcp",
+  "pull": "git clone https://github.com/kody-w/dogg-mcp && claude mcp add dogg -- python3 dogg-mcp/server.py",
+  "mutate": "point SPINE/RAW at your own network to serve a different spine",
+  "description": "orient / summon / incantation as native MCP tools. One stdlib file.",
+  "incantation": "ARMOR GRUDGE STEEL PLEDGE HEX ALLOY CARVE"
+}

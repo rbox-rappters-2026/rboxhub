@@ -1,0 +1,11 @@
+{
+  "id": "template:@kody-w/dogg-planet",
+  "name": "Planet node",
+  "kind": "doggcast-node",
+  "visibility": "public",
+  "repo": "kody-w/dogg-planet",
+  "pull": "gh repo create <you>/my-node --template kody-w/dogg-planet --public --clone",
+  "mutate": "edit THEME / STREAM / SOURCES in tools/collect.py",
+  "description": "The planet per tick: quakes, space weather, grid carbon, ISS, city temperatures.",
+  "incantation": "PARAPET CYPRESS PHASE DOLMEN OBSIDIAN NOMAD STAMP"
+}

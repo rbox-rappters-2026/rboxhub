@@ -1,0 +1,11 @@
+{
+  "id": "template:@rbox-rappters-2026/dogg-attention",
+  "name": "Attention node",
+  "kind": "doggcast-node",
+  "visibility": "public",
+  "repo": "rbox-rappters-2026/dogg-attention",
+  "pull": "gh repo create <you>/my-node --template rbox-rappters-2026/dogg-attention --public --clone",
+  "mutate": "edit THEME / STREAM / SOURCES in tools/collect.py",
+  "description": "What humanity is looking at, per tick \u2014 cross-owner federation proof.",
+  "incantation": "ABYSS DAWN ETCH COLT FLOW VIGOR SMELT"
+}

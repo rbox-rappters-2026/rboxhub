@@ -1,0 +1,11 @@
+{
+  "id": "template:@rbox-rappters-2026/rapterbox-ancestor",
+  "name": "The ancestor organism",
+  "kind": "estate-engine",
+  "visibility": "PRIVATE \u2014 the lineage root",
+  "repo": "rbox-rappters-2026/rapterbox-ancestor",
+  "pull": "(company only) \u2014 every shipped rapterbox descends from it via parent_rappid",
+  "mutate": "per-customer mutation at delivery; identity minted per rapp/1 \u00a76.2",
+  "description": "The estate engine every customer rapterbox is grown from.",
+  "incantation": "BRIGHT MOTE HEX CHARGE STREAM REVOKE RUNE"
+}

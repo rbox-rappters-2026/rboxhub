@@ -1,0 +1,11 @@
+{
+  "id": "template:@kody-w/doggcast",
+  "name": "DOGGCAST channel",
+  "kind": "media-channel",
+  "visibility": "public",
+  "repo": "kody-w/doggcast",
+  "pull": "git clone https://github.com/kody-w/doggcast my-channel",
+  "mutate": "replace videos/, run tools/cast.py per film \u2014 every video content-addressed + tick-anchored",
+  "description": "Films as verifiable casts: player page + cast chain + live network side panel.",
+  "incantation": "ROGUE REGENT BEQUEST PUZZLE ARMOR SINEW SHARD"
+}

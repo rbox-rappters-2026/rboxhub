@@ -1,0 +1,11 @@
+{
+  "id": "template:@kody-w/dogg-verdict",
+  "name": "Verdict node (derived judgment)",
+  "kind": "doggcast-node",
+  "visibility": "public",
+  "repo": "kody-w/dogg-verdict",
+  "pull": "gh repo create <you>/my-node --template kody-w/dogg-verdict --public --clone",
+  "mutate": "swap _judgment() for your analysis \u2014 your model's view becomes a subscribable, unforgeable doggcast",
+  "description": "The analytics layer: anomaly z-scores + a quiet index, every conclusion auditable to source frames.",
+  "incantation": "TRIBE MARE ORE INQUISITOR TAUNT CHIME ANVIL"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "template:@rbox-rappters-2026/rapterbox-business-template",
+  "name": "Business machine (attract/convert/retain)",
+  "kind": "business",
+  "visibility": "PRIVATE \u2014 delivered via engagement",
+  "repo": "rbox-rappters-2026/rapterbox-business-template",
+  "pull": "(grant required) git clone git@github.com:rbox-rappters-2026/rapterbox-business-template",
+  "mutate": "fill customer.json, python3 mutate.py customer.json <dest> \u2014 refuses to ship with unfilled slots",
+  "description": "The full pipeline: form intake -> chained leads -> outreach/brief/content/launch bundles -> pilot -> verification report. Human sends everything; the chain records everything.",
+  "incantation": "TERRAIN NAVE CLIFF HEW CORONA MOAT CARVE"
+}

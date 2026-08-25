@@ -1,0 +1,3 @@
+# rboxhub
+
+> The RapterBox template library: JSON cards (cards/INDEX.json) with one-command pulls + 7-word incantations. Public working systems (doggcast nodes, MCP, channel) + private engagement templates. Store: see Pages. Network: https://kody-w.github.io/dogg/

@@ -1,0 +1,11 @@
+{
+  "id": "template:@kody-w/dogg-markets",
+  "name": "Markets node",
+  "kind": "doggcast-node",
+  "visibility": "public",
+  "repo": "kody-w/dogg-markets",
+  "pull": "gh repo create <you>/my-node --template kody-w/dogg-markets --public --clone",
+  "mutate": "edit THEME / STREAM / SOURCES in tools/collect.py, enable the scheduled workflow",
+  "description": "Money per tick: spots, FX, mcap, settlement fees. Actions-cron autonomous; fork = a node in minutes.",
+  "incantation": "BEAM COPPER EPIC WAX STEP ENHANCE TEMPER"
+}
